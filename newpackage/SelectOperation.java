@@ -27,7 +27,8 @@ class SelectOperation {
                 
                 break;
                  case 3:
-                System.out.println("Delete student");
+                // System.out.println("Delete student");
+                new DeleteStudent();
                 
                 break;
                  case 4:
