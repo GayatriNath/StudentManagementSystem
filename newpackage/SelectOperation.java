@@ -17,11 +17,10 @@ class SelectOperation {
         choice = sc.nextInt();
         switch (choice) {
             case 1:
-              System.out.println("New student here");
+            //   System.out.println("New student here");
+                new InsertStudent();
 
-                
-
-                break;
+                 break;
                  case 2:
                 System.out.println("Update Student here");
                 
@@ -31,7 +30,8 @@ class SelectOperation {
                 
                 break;
                  case 4:
-              System.out.println("Display students details");
+            //   System.out.println("Display students details");
+                 new DisplayStudent();
                 
                 break;
                  case 5:
