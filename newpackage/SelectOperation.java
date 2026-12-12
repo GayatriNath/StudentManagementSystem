@@ -22,7 +22,8 @@ class SelectOperation {
 
                  break;
                  case 2:
-                System.out.println("Update Student here");
+                // System.out.println("Update Student here");
+                new UpdateStudent();
                 
                 break;
                  case 3:
